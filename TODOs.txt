@@ -1,0 +1,2 @@
+1. Clean up code.
+2. Handle multiple wallets instead of just 1.
